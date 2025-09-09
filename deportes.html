@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftBook - Libretas Personalizadas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+  max-width: 80px;      /* tamaño del logo */
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 50%;   /* 🔥 lo hace redondo */
+  border: 3px solid white; /* opcional: borde blanco alrededor */
+}
+    header h1 {
+      font-size: 2.5rem;
+      margin: 5px 0;
+      color: #FFD700; /* Amarillo dorado para resaltar */
+    }
+    header h2 {
+      font-size: 1.2rem;
+      margin: 0;
+      font-weight: normal;
+      color: #ddd;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    h3 {
+      margin-top: 10px;
+    }
+    .contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* siempre 3 columnas */
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* El último producto (Caricaturas) lo centramos */
+.contenedor .producto:last-child {
+  grid-column: 2; /* se ubica en la columna del medio */
+}
+    .producto {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .producto img {
+  width: 180px;
+  border-radius: 10px;
+  transition: transform 0.3s ease; /* transición suave */
+}
+
+.producto img:hover {
+  transform: scale(1.2); /* 🔥 se amplía un 10% */
+}
+    .btn-comprar, .btn-ver {
+      display: inline-block;
+      margin: 8px 5px;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn-comprar {
+      background: #25D366;
+      color: white;
+    }
+    .btn-ver {
+      background: #007bff;
+      color: white;
+    }
+    footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Aquí colocas tu logo -->
+    <img src="logo.jpg" alt="Logo CraftBook">
+    <h1>CraftBook</h1>
+    <h2>📒 Libretas Personalizadas</h2>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="musica.html">Música</a>
+      <a href="deportes.html">Deportes</a>
+      <a href="peliculas.html">Películas</a>
+      <a href="naturaleza.html">Naturaleza</a>
+      <a href="anime.html">Anime</a>
+      <a href="caricaturas.html">Caricaturas</a>
+    </nav>
+  </header>
+
+    <h2 style="text-align:center; margin: 20px 0;">Colección de Deportes ⚽</h2>
+
+  <main class="contenedor">
+    <!-- Producto Cristiano Ronaldo -->
+    <div class="producto">
+      <img src="cristiano_ronaldo.jpg" alt="Cristiano Ronaldo">
+      <h3>Cristiano Ronaldo</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Cristiano%20Ronaldo" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Diego Maradona -->
+    <div class="producto">
+      <img src="diego_maradona.jpg" alt="Diego Maradona">
+      <h3>Diego Maradona</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Diego%20Maradona" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Andres Iniesta -->
+    <div class="producto">
+      <img src="andres_iniesta.jpg" alt="Andres Iniesta">
+      <h3>Andres Iniesta</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Andres%20Iniesta" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Jude Bellingham -->
+    <div class="producto">
+      <img src="jude_bellingham.jpg" alt="Jude Bellingham">
+      <h3>Jude Bellingham</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Jude%20Bellingham" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Lamine Yamal -->
+    <div class="producto">
+      <img src="lamine_yamal.jpg" alt="Lamine Yamal">
+      <h3>Lamine Yamal</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Lamine%20Yamal" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Lionel Messi -->
+    <div class="producto">
+      <img src="lionel_messi.jpg" alt="Lionel Messi">
+      <h3>Lionel Messi</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Lionel%20Messi" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Kylian Mbappe -->
+    <div class="producto">
+      <img src="kylian_mbappe.jpg" alt="Kylian Mbappe">
+      <h3>Kylian Mbappe</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Kylian%20Mbappe" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Neymar Jr -->
+    <div class="producto">
+      <img src="neymar_jr.jpg" alt="Neymar Jr">
+      <h3>Neymar Jr</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Neymar%20Jr" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Pelé -->
+    <div class="producto">
+      <img src="pele.jpg" alt="Pelé">
+      <h3>Pelé</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Pelé" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Roberto Carlos -->
+    <div class="producto">
+      <img src="roberto_carlos.jpg" alt="Roberto Carlos">
+      <h3>Roberto Carlos</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Roberto%20Carlos" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Toni Kroos -->
+    <div class="producto">
+      <img src="toni_kroos.jpg" alt="Toni Kroos">
+      <h3>Toni Kroos</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Toni%20Kroos" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Vinicius Junior -->
+    <div class="producto">
+      <img src="vinicius_junior.jpg" alt="Vinicius Junior">
+      <h3>Vinicius Junior</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Vinicius%20Junior" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Zinedine Zidane -->
+    <div class="producto">
+      <img src="zinedine_zidane.jpg" alt="Zinedine Zidane">
+      <h3>Zinedine Zidane</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Zinedine%20Zidane" target="_blank">Comprar</a>
+    </div>
+
+    <!-- Producto Zlatan Ibrahimovic -->
+    <div class="producto">
+      <img src="zlatan_ibrahimovic.jpg" alt="Zlatan Ibrahimovic">
+      <h3>Zlatan Ibrahimovic</h3>
+      <div class="precios">
+        <p><strong>Pequeño:</strong> L.30</p>
+        <p><strong>Mediano:</strong> L.45</p>
+        <p><strong>Grande:</strong> L.58</p>
+      </div>
+      <a class="btn-comprar" href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Zlatan%20Ibrahimovic" target="_blank">Comprar</a>
+    </div>
+
+  </main>
+
+
+  <footer>
+    <p>© 2025 CraftBook. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftBook - Libretas Personalizadas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+  max-width: 80px;      /* tamaño del logo */
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 50%;   /* 🔥 lo hace redondo */
+  border: 3px solid white; /* opcional: borde blanco alrededor */
+}
+    header h1 {
+      font-size: 2.5rem;
+      margin: 5px 0;
+      color: #FFD700; /* Amarillo dorado para resaltar */
+    }
+    header h2 {
+      font-size: 1.2rem;
+      margin: 0;
+      font-weight: normal;
+      color: #ddd;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    h3 {
+      margin-top: 10px;
+    }
+    .contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* siempre 3 columnas */
+  gap: 20px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* El último producto (Caricaturas) lo centramos */
+.contenedor .producto:last-child {
+  grid-column: 2; /* se ubica en la columna del medio */
+}
+    .producto {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .producto img {
+  width: 180px;
+  border-radius: 10px;
+  transition: transform 0.3s ease; /* transición suave */
+}
+
+.producto img:hover {
+  transform: scale(1.2); /* 🔥 se amplía un 10% */
+}
+    .btn-comprar, .btn-ver {
+      display: inline-block;
+      margin: 8px 5px;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .btn-comprar {
+      background: #25D366;
+      color: white;
+    }
+    .btn-ver {
+      background: #007bff;
+      color: white;
+    }
+    footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Aquí colocas tu logo -->
+    <img src="img/logo.jpg" alt="Logo CraftBook">
+    <h1>CraftBook</h1>
+    <h2>📒 Libretas Personalizadas</h2>
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="musica.html">Música</a>
+      <a href="deportes.html">Deportes</a>
+      <a href="peliculas.html">Películas</a>
+      <a href="naturaleza.html">Naturaleza</a>
+      <a href="anime.html">Anime</a>
+      <a href="caricaturas.html">Caricaturas</a>
+    </nav>
+  </header>
+
+  <h2 style="text-align:center; margin: 20px 0;">Descubre nuestras categorías 👇</h2>
+
+  <main class="contenedor">
+    <!-- Ejemplo Música -->
+    <div class="producto">
+      <img src="Milo_J.jpg" alt="Libreta Música">
+      <h3>Música</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Milo J" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="musica.html">Ver más</a>
+    </div>  
+
+    <div class="producto">
+      <img src="pele.jpg" alt="Libreta Deporte">
+      <h3>Deporte</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Pele" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="deportes.html">Ver más</a>
+    </div>
+
+    <div class="producto">
+      <img src="Deadppooll_y_Wolverine.jpg" alt="Libreta Peliculas">
+      <h3>Peliculas</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Deadpool" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="peliculas.html">Ver más</a>
+    </div>
+
+    <div class="producto">
+      <img src="Naturaleza_1.jpg" alt="Libreta Naturaleza">
+      <h3>Naturaleza</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Naturaleza" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="naturaleza.html">Ver más</a>
+    </div>
+
+    <div class="producto">
+      <img src="Baki.jpg" alt="Libreta Anime">
+      <h3>Anime</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20Baki" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="anime.html">Ver más</a>
+    </div>
+
+    <div class="producto">
+      <img src="South_Park.jpg" alt="Libreta Caricaturas">
+      <h3>Caricaturas</h3>
+      <a class="btn-comprar" 
+         href="https://wa.me/50494190664?text=Hola!%20Quiero%20esta%20libreta%20👉%20South" 
+         target="_blank">Comprar</a>
+      <a class="btn-ver" href="caricaturas.html">Ver más</a>
+    </div>
+  </main>
+  <br>
+  <br>
+  <footer>
+  <p>© 2025 CraftBook. Todos los derechos reservados.</p>
+</footer>
+</body>
+</html>
